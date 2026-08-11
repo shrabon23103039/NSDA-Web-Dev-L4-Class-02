@@ -1,0 +1,25 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}School Management System | {{ site_title|default:_("Django site admin") }}{% endblock %}
+
+{% block branding %}
+<div id="branding">
+    <div id="site-name">
+        <div class="logo">SM</div>
+        <div>
+            <div style="font-weight:800; font-size:18px">School Management</div>
+            <div style="color:#94a3b8; font-size:12px">School Management System</div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extrahead %}
+<link rel="stylesheet" type="text/css" href="{% static 'school/admin.css' %}">
+<style>
+/* small override to admin content area */
+#content {padding:24px}
+#content-main {max-width:1200px; margin:auto}
+</style>
+{% endblock %}

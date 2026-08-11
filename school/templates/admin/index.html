@@ -1,0 +1,28 @@
+{% extends "admin/index.html" %}
+{% load admin_extras %}
+
+{% block content %}
+<div class="dashboard-cards">
+    {% get_counts as counts %}
+    <div class="card">
+        <div class="label">Students</div>
+        <div class="value">{{ counts.students }}</div>
+    </div>
+    <div class="card">
+        <div class="label">Teachers</div>
+        <div class="value">{{ counts.teachers }}</div>
+    </div>
+    <div class="card">
+        <div class="label">Users</div>
+        <div class="value">{{ counts.users }}</div>
+    </div>
+    <div class="card">
+        <div class="label">Groups</div>
+        <div class="value">{{ counts.groups }}</div>
+    </div>
+</div>
+
+<div style="margin-top:18px">
+    {{ block.super }}
+</div>
+{% endblock %}
